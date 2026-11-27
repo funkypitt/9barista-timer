@@ -55,6 +55,32 @@ void main() {
     await tester.pumpWidget(const SizedBox());
   });
 
+  testWidgets('cancel goes back to the start, from heating and from extraction', (tester) async {
+    var clock = 0;
+    nowMs = () => clock;
+    forcedLanguage = 'en';
+    await tester.pumpWidget(const TimerApp());
+    expect(find.text('✕  CANCEL'), findsNothing);
+    await tester.tap(find.text('TAP TO START'));
+    clock += 5000;
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.tap(find.text('✕  CANCEL'));
+    await tester.pump();
+    expect(find.text('TAP TO START'), findsOneWidget);
+    expect(find.text('✕  CANCEL'), findsNothing);
+    // again, this time from the extraction
+    await tester.tap(find.text('TAP TO START'));
+    clock += 200000;
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.tap(find.text('3:20'));
+    clock += 3000;
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.tap(find.text('✕  CANCEL'));
+    await tester.pump();
+    expect(find.text('TAP TO START'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+  });
+
   testWidgets('care page opens from the result and a tap goes back', (tester) async {
     await brew(tester, 27000);
     await tester.tap(find.text('care and maintenance'));

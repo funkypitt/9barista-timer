@@ -180,6 +180,24 @@ class _TimerScreenState extends State<TimerScreen> {
                 alignment: Alignment.center,
                 children: [
                   Positioned.fill(child: content),
+                  // A brew started by mistake: back to the start without tapping through
+                  // the phases (the iPhone has no back button).
+                  if ((phase == Phase.heating || phase == Phase.extracting) && !care)
+                    Positioned(
+                      top: 8,
+                      left: 8,
+                      child: GestureDetector(
+                        behavior: HitTestBehavior.opaque,
+                        onTap: () => setState(() => _setPhase(Phase.idle)),
+                        child: Padding(
+                          padding: const EdgeInsets.all(16),
+                          child: Text(
+                            tr('cancel'),
+                            style: const TextStyle(color: dim, fontSize: 13, letterSpacing: 2),
+                          ),
+                        ),
+                      ),
+                    ),
                   if (phase == Phase.idle && !care)
                     Positioned(
                       bottom: 24,

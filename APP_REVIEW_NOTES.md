@@ -1,4 +1,4 @@
-# App Review Notes — Timer for 9Barista 1.3.2 (ID 6836684242)
+# App Review Notes — Timer for 9Barista 1.3.3 (ID 6836684242)
 
 ## Purpose and audience
 A free, offline stopwatch for making espresso on a 9Barista, a stovetop espresso machine sold by a third party (9Barista Ltd). It times the two phases of a brew (heating on the stove, then extraction) and says whether to grind finer or coarser. Audience: home coffee enthusiasts who own this machine. No ads, no account, no purchases.
@@ -11,6 +11,7 @@ The whole screen is one tap target.
 4. Tap when done: a summary shows both times and advice (GRIND FINER / GRIND COARSER / PERFECT).
 5. On the summary, tap "care and maintenance" for a cleaning guide (footer: "from the 9Barista guides · unofficial app"). Tap anywhere to go back.
 6. Tap to reset.
+7. A brew started by mistake: during heating or extraction, tap "✕ CANCEL" (top left) to go back to the first screen.
 No real coffee machine is needed to review the app: tapping through the steps works the same.
 
 ## External services

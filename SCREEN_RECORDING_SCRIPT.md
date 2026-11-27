@@ -1,9 +1,9 @@
-# Script de l'enregistrement d'écran — Timer for 9Barista 1.3.2
+# Script de l'enregistrement d'écran — Timer for 9Barista 1.3.3
 
 Durée visée : 60–90 s, sur un iPhone physique, sans couper. Pas besoin de vraie machine : il suffit de taper aux bons moments.
 
 ## Avant de filmer
-- iPhone à jour (dernière version d'iOS), app 1.3.2 installée (TestFlight ou build de review).
+- iPhone à jour (dernière version d'iOS), app 1.3.3 installée (TestFlight ou build de review).
 - Langue de l'iPhone en **anglais** si possible (Réglages → Général → Langue), pour que le relecteur lise « unofficial app ». Sinon, la mention française « application non officielle » apparaît.
 - Mode Ne pas déranger, batterie chargée, l'app fermée (balayer vers le haut dans le sélecteur d'apps).
 - Ajouter « Enregistrement de l'écran » au Centre de contrôle (Réglages → Centre de contrôle) si absent.
