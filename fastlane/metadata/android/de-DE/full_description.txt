@@ -1,0 +1,11 @@
+Ein minimalistischer Espresso-Timer für die 9Barista, die Espressomaschine für den Herd. Drei Tipper pro Bezug, mehr nicht.
+
+1. Tippen, um das Aufheizen zu starten – zählt hoch, warnt nach 8 Minuten.
+2. Tippen, wenn der Espresso erscheint – Extraktionstimer mit Fortschrittsring, grün im Zielbereich von 25–30 s.
+3. Tippen, wenn fertig – Ergebnis und Empfehlung zur Anpassung des Mahlgrads.
+
+Haptisches Feedback bei 25 s, 30 s und 8 min. Der Bildschirm bleibt während der Zubereitung an. Keine Werbung, kein Tracking, keine Konten. Einzige Berechtigung: Vibration.
+
+Dies ist eine inoffizielle, von einem Fan erstellte App. Sie ist weder mit 9Barista Ltd. verbunden noch wird sie von ihr unterstützt. „9Barista“ ist eine Marke ihres Inhabers und wird hier nur verwendet, um die Maschine zu bezeichnen, für die der Timer gedacht ist.
+
+Pierre Gallaz · entwickelt mit Claude Code

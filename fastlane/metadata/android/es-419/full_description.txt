@@ -1,0 +1,11 @@
+Un temporizador de espresso minimalista para la 9Barista, la cafetera espresso de estufa. Tres toques por café, nada más.
+
+1. Toca para empezar a calentar — cuenta hacia arriba, avisa a los 8 minutos.
+2. Toca cuando salga el espresso — temporizador de extracción con anillo de progreso, verde en la zona objetivo de 25–30 s.
+3. Toca al terminar — resultados y consejo para ajustar la molienda.
+
+Respuesta háptica a los 25 s, 30 s y 8 min. La pantalla permanece encendida durante la preparación. Sin anuncios, sin rastreo, sin cuentas. Único permiso: vibración.
+
+Esta es una app no oficial, hecha por un aficionado. No está afiliada a 9Barista Ltd. ni cuenta con su respaldo. “9Barista” es una marca de su propietario y se usa aquí únicamente para identificar la máquina para la que está pensado el temporizador.
+
+Pierre Gallaz · desarrollado con Claude Code

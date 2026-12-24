@@ -1,0 +1,11 @@
+Um temporizador de espresso minimalista para a 9Barista, a máquina de espresso de fogão. Três toques por café, nada mais.
+
+1. Toque para começar a aquecer — contagem crescente, avisa aos 8 minutos.
+2. Toque quando o espresso aparecer — temporizador de extração com anel de progresso, verde na zona-alvo de 25–30 s.
+3. Toque quando terminar — resultados e conselho para ajustar a moagem.
+
+Resposta háptica aos 25 s, 30 s e 8 min. A tela permanece ligada durante o preparo. Sem anúncios, sem rastreamento, sem contas. Única permissão: vibração.
+
+Este é um app não oficial, feito por um fã. Não é afiliado à 9Barista Ltd. nem endossado por ela. “9Barista” é uma marca do respectivo proprietário e é usada aqui apenas para identificar a máquina a que o temporizador se destina.
+
+Pierre Gallaz · desenvolvido com Claude Code
